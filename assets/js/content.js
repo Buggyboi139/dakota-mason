@@ -278,6 +278,7 @@
         detail: 'Built in Three.js and wrapped for iOS and Android with Capacitor, with touch and desktop controls and adjustable graphics levels for phones.',
         image: { src: url('assets/img/pearltide.jpg'), w: 1024, h: 500, alt: 'Pearl Tide game art' },
         links: [
+          { label: 'App Store', href: 'https://apps.apple.com/app/pearl-tide-cozy-mermaid-life/id6820164397' },
           { label: 'pearltide.world', href: 'https://pearltide.world/' },
         ],
       },
