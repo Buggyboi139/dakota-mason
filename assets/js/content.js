@@ -274,11 +274,12 @@
         name: 'Pearl Tide',
         tag: 'Mobile game · Three.js · Capacitor',
         started: '2026-10',
-        description: 'A cozy 3D mermaid game, live on the App Store for iPhone. Players swim a reef, a kelp forest, and crystal caverns, help the sea creatures they meet, and decorate a home in a sunken ship across a four-chapter story.',
+        description: 'A cozy 3D mermaid game, live on the App Store and Google Play. Players swim a reef, a kelp forest, and crystal caverns, help the sea creatures they meet, and decorate a home in a sunken ship across a four-chapter story.',
         detail: 'Built in Three.js and wrapped for iOS and Android with Capacitor, with touch and desktop controls and adjustable graphics levels for phones.',
         image: { src: url('assets/img/pearltide.jpg'), w: 1024, h: 500, alt: 'Pearl Tide game art' },
         links: [
           { label: 'App Store', href: 'https://apps.apple.com/app/pearl-tide-cozy-mermaid-life/id6820164397' },
+          { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.pearltide.swim' },
           { label: 'pearltide.world', href: 'https://pearltide.world/' },
         ],
       },
